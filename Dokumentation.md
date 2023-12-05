@@ -14,6 +14,8 @@ Hangman ist ein einfaches Buchstabenratespiel. Im Deutschen ist es bei den meist
 Benötigt werden üblicherweise Stift und Papier. Es können beliebig viele Mitspieler mitspielen, häufig sind es jedoch nur zwei. Der erste Spieler denkt sich jetzt ein beliebiges Wort aus. Anstatt der Buchstaben zu schreiben, markiert er die einzelnen Buchstaben durch Striche „_“. Der andere Spieler beginnt jetzt einzelne Buchstaben zu erraten. Sollte der Buchstabe in dem Wort vorhanden sein, trägt der erste Mitspieler den Buchstaben an passender Stelle ein. Falls der Buchstabe mehrfach vorkommt, wird er an all diesen Stellen eingetragen. Ist der Buchstabe jedoch nicht in dem Wort vorhanden, wird der erste Strich des Galgenmännchens gemalt. Der erste Spieler würde gewinnen, wenn die Zeichnung des Galgenmännchens vervollständigt ist. Der ratende Spieler würde gewinnen, wenn er das Wort errät, bevor das Galgenmännchen vervollständigt wird.
 
 Es gibt verschieden Varianten des Galgenmännchens, sodass der der ratende Spieler verschieden viele Versuche hat, das Wort zu erraten. Je nach Schwierigkeitsgrad schwankt die Anzahl meist zwischen 10 – 15 Versuchen.
+
+![galgenmännchen bild](https://play-lh.googleusercontent.com/P5-sFBrl6SRilx3XZEz_b5Hqw4V-7ftTC56hnkk-_nWDbcnmXjoAaS6oFzqvdFC6K0w)
  
 ## **Erste Vorüberlegungen**
 * 	40 Wörter rausuchen, die erraten werden können
