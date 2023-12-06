@@ -39,7 +39,7 @@ Die in den Vorüberlegungen festgelegten Schritte werden auf die einzelnen Grupp
 * 	Melissa: Definiert, welche Sätze angezeigt werden, wenn man verliert bzw. gewinnt.
 * 	Lana: Schreibt die Dokumentation.
 Die Aufgabe von allen Gruppenmitgliedern ist es, Probleme im Code zu suchen und zu versuchen diese zu beheben. Dies geschieht alleine daheim, aber auch in Videokonferenzen, die regelmäßig stattfinden. In den Meetings besteht außerdem die Möglichkeit sich gegenseitig zu helfen und auch außerhalb von Git Hub auf dem neuesten Stand zu bleiben.
-**### 3.1 Versuch 1**
+### **3.1 Versuch 1**
 Vor dem Treffen am 6.12 hat jedes Mitglied die Aufgabe angefangen, die ihm zugeteilt worden ist. Im Meeting dann werden die Codes zusammengeführt. Dabei ergeben sich einige Probleme, die im Folgenden dann besprochen werden.
 
 
