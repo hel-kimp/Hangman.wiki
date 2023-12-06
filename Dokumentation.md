@@ -44,7 +44,7 @@ Die Aufgabe von allen Gruppenmitgliedern ist es, Probleme im Code zu suchen und 
 ### **3.1 Versuch 1**
 Vor dem Treffen am 6.12 hat jedes Mitglied die Aufgabe angefangen, die ihm zugeteilt worden ist. Im Meeting dann werden die Codes zusammengeführt. Dabei ergeben sich einige Probleme, die im Folgenden dann besprochen werden.
 
-![Tabelle für Probleme und Lösungsansätze](Tabelle.png)
+![Tabelle für Probleme und Lösungsansätze](\\rauch.net\Benutzer\Home\klein\Eigene Dateien\Documents\DHBW\Semester 1\Programieren\Projekt\Tabelle.png)
 
 
 
