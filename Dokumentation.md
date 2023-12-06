@@ -30,4 +30,17 @@ Es gibt verschieden Varianten des Galgenmännchens, sodass der der ratende Spiel
 * 	Verlieren: neues Bild, alles andere weg "Du hast leider verloren. Das richtige Wort wäre gewesen: ____"
 * 	Gewonnen: neues Bild, alles andere weg "Herzlichen Glückwunsch! Du hast gewonnen! Das Wort ist ___"
 
+## **3 Arbeitseinteilung und Git Hub**
+Die in den Vorüberlegungen festgelegten Schritte werden auf die einzelnen Gruppenmitglieder verteilt. In Git Hub ist ein eigenes Repository erstellt worden. Alle Mitglieder der Gruppe sind auch gleichzeitig Contributors und können am Projekt weiterarbeiten. Für die einzelnen Versuche, die gebraucht werden, wird eine neue Kopie erstellt, in der Probleme behoben werden, die im vorherigen Versuch noch auftreten.
+**Die Aufgaben wurden folgendermaßen aufgeteilt:**
+	* Friederike: Sucht 40 Wörter heraus, die am Ende erraten werden können.
+* 	Helene: Kümmert sich um die while-Schleifen, also um das, das ausgeblendet wird, je nachdem welches Zeichen eingegeben wird.
+* 	Nicole: Gestaltet das Galgenmännchen, sodass der ratende Spieler 6 Versuche hat, und die Reihenfolge, in der die Striche angezeigt werden.
+* 	Melissa: Definiert, welche Sätze angezeigt werden, wenn man verliert bzw. gewinnt.
+* 	Lana: Schreibt die Dokumentation.
+Die Aufgabe von allen Gruppenmitgliedern ist es, Probleme im Code zu suchen und zu versuchen diese zu beheben. Dies geschieht alleine daheim, aber auch in Videokonferenzen, die regelmäßig stattfinden. In den Meetings besteht außerdem die Möglichkeit sich gegenseitig zu helfen und auch außerhalb von Git Hub auf dem neuesten Stand zu bleiben.
+**### 3.1 Versuch 1**
+Vor dem Treffen am 6.12 hat jedes Mitglied die Aufgabe angefangen, die ihm zugeteilt worden ist. Im Meeting dann werden die Codes zusammengeführt. Dabei ergeben sich einige Probleme, die im Folgenden dann besprochen werden.
+
+
 
