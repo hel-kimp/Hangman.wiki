@@ -63,3 +63,11 @@ Buchstaben, die richtig erraten werden, werden nicht anstatt des Striches angeze
 ### **3.2 Versuch 2**
 Während des Treffens am 6.12 werden einige der Probleme aus Versuch 1 gelöst, einige der Probleme bleiben jedoch bestehen.  Zum einen ist die Reihenfolge, in der das Galgenmännchen angezeigt wird, jetzt richtig. Die cases sind unbenannt worden, sodass case 0 jetzt als Erstes im Code steht und nicht case 6 wie im vorherigen Versuch. Außerdem ist ein neuer String eingefügt worden. Dieser sorgt dafür, dass die Striche jetzt an Stelle der Buchstaben angezeigt werden. Für die anderen beiden Probleme sind bisher keine Lösungen vorhanden.)
  
+Die while-Schleife läuft solange, wie die Anzahl der falscheEingaben kleiner als 10 ist. Dies bedeutet, dass der Spieler bis zu 10 falsche Eingaben machen darf, bevor das Spiel endet.
+System.out.print("Gib einen Buchstaben ein: ");: Gibt eine Aufforderung aus, einen Buchstaben einzugeben.
+char eingabe = scanner.next().toLowerCase().charAt(0);: Nimmt die Eingabe des Spielers entgegen, wandelt sie in Kleinbuchstaben um und speichert den ersten Buchstaben in der Variable eingabe.
+if (!Character.isLetter(eingabe)): Überprüft, ob die Eingabe ein Buchstabe ist. Falls nicht, wird eine Fehlermeldung ausgegeben, und die Schleife wird erneut durchlaufen.
+if (bereitsGeraten(eingabe, gerateneBuchstaben)): Überprüft, ob der eingegebene Buchstabe bereits zuvor geraten wurde. Falls ja, wird eine entsprechende Meldung ausgegeben, und die Schleife wird erneut durchlaufen.
+if (überprüfeEingabe(eingabe, gesuchtesWort, gerateneBuchstaben)): Überprüft, ob der eingegebene Buchstabe im gesuchten Wort vorkommt. Falls ja, wird eine Erfolgsmeldung ausgegeben.
+Andernfalls (else-Zweig) wird die Anzahl der falscheEingaben erhöht, eine entsprechende Meldung ausgegeben, und eine Funktion zeigeGalgenmännchen aufgerufen, um den Spielstand visuell darzustellen.
+
