@@ -47,12 +47,25 @@ Die in den Vorüberlegungen festgelegten Schritte werden auf die einzelnen Grupp
 Die Aufgabe von allen Gruppenmitgliedern ist es, Probleme im Code zu suchen und zu versuchen diese zu beheben. Dies geschieht alleine daheim, aber auch in Videokonferenzen, die regelmäßig stattfinden, oder in persönlichen Treffen. In den Meetings besteht außerdem die Möglichkeit sich gegenseitig zu helfen und auch sich außerhalb von Git Hub auf den neuesten Stand zu bringen.
 
 ## **4 Endgültiger Versuch**
+
+wortListe: hier wird Array von Strings erstellt, das verschiedene Weihnachtsbegriffe enthält. Jeder Begriff ist ein Element im Array.
+
+wortRaten: Ein zufälliger Begriff aus der wortListe wird ausgewählt und der Variable wortRaten zugewiesen. Dies geschieht mit Hilfe der Random-Klasse, die einen zufälligen Index im Bereich der Länge der wortListe generiert.
+
+gerateneBuchstaben: Ein Array von Zeichen wird erstellt, um die Buchstaben zu speichern, die der Benutzer bereits geraten hat. Die Länge dieses Arrays entspricht der Länge des ausgewählten Wortes.
+
+falscheEingaben: Eine Variable vom Typ int wird erstellt, um die Anzahl der falschen Eingaben zu zählen. Diese Variable wird auf 0 initialisiert und später im Programm erhöht, wenn der Benutzer einen falschen Buchstaben rät.
  
 Die while-Schleife läuft solange, wie die Anzahl der falscheEingaben kleiner als 10 ist. Dies bedeutet, dass der Spieler bis zu 10 falsche Eingaben machen darf, bevor das Spiel endet.
+
 System.out.print("Gib einen Buchstaben ein: ");: Gibt eine Aufforderung aus, einen Buchstaben einzugeben.
 char eingabe = scanner.next().toLowerCase().charAt(0);: Nimmt die Eingabe des Spielers entgegen, wandelt sie in Kleinbuchstaben um und speichert den ersten Buchstaben in der Variable eingabe.
+
 if (!Character.isLetter(eingabe)): Überprüft, ob die Eingabe ein Buchstabe ist. Falls nicht, wird eine Fehlermeldung ausgegeben, und die Schleife wird erneut durchlaufen.
+
 if (bereitsGeraten(eingabe, gerateneBuchstaben)): Überprüft, ob der eingegebene Buchstabe bereits zuvor geraten wurde. Falls ja, wird eine entsprechende Meldung ausgegeben, und die Schleife wird erneut durchlaufen.
+
 if (überprüfeEingabe(eingabe, gesuchtesWort, gerateneBuchstaben)): Überprüft, ob der eingegebene Buchstabe im gesuchten Wort vorkommt. Falls ja, wird eine Erfolgsmeldung ausgegeben.
+
 Andernfalls (else-Zweig) wird die Anzahl der falscheEingaben erhöht, eine entsprechende Meldung ausgegeben, und eine Funktion zeigeGalgenmännchen aufgerufen, um den Spielstand visuell darzustellen.
 
