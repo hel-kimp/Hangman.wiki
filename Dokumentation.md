@@ -47,21 +47,6 @@ Die in den Vorüberlegungen festgelegten Schritte werden auf die einzelnen Grupp
 Die Aufgabe von allen Gruppenmitgliedern ist es, Probleme im Code zu suchen und zu versuchen diese zu beheben. Dies geschieht alleine daheim, aber auch in Videokonferenzen, die regelmäßig stattfinden, oder in persönlichen Treffen. In den Meetings besteht außerdem die Möglichkeit sich gegenseitig zu helfen und auch sich außerhalb von Git Hub auf den neuesten Stand zu bringen.
 
 ## **4 Endgültiger Versuch**
-### **(3.1 Versuch 1**
-Vor dem Treffen am 6.12 hat jedes Mitglied die Aufgabe angefangen, die ihm zugeteilt worden ist. Im Meeting dann werden die Codes zusammengeführt. Dabei ergeben sich einige Probleme, die im Folgenden dann besprochen werden.
-
-Probleme | Lösungsansätze
-
-Galgenmännchen nach einer Buchstabeneingabe schon fast vollständig. | Die Benennung der cases wird verändert, sodass anstatt case 6 case 0 als Erstes im Code steht.
-
-Buchstaben, die geraten werden, entweder falsch oder anscheinend schon geraten, auch wenn dies nicht der Fall ist oder der Code von Neuem ausgeführt wird. | Einen Punkt finden, an dem ein break in die Schleife eingebaut werden könnte oder anderen Fehler in der Schleife finden.
-
-Striche, die für die Buchstaben stehen, werden nicht angezeigt. | Einfügen eines neuen Strings.
-
-Buchstaben, die richtig erraten werden, werden nicht anstatt des Striches angezeigt. | 
-
-### **3.2 Versuch 2**
-Während des Treffens am 6.12 werden einige der Probleme aus Versuch 1 gelöst, einige der Probleme bleiben jedoch bestehen.  Zum einen ist die Reihenfolge, in der das Galgenmännchen angezeigt wird, jetzt richtig. Die cases sind unbenannt worden, sodass case 0 jetzt als Erstes im Code steht und nicht case 6 wie im vorherigen Versuch. Außerdem ist ein neuer String eingefügt worden. Dieser sorgt dafür, dass die Striche jetzt an Stelle der Buchstaben angezeigt werden. Für die anderen beiden Probleme sind bisher keine Lösungen vorhanden.)
  
 Die while-Schleife läuft solange, wie die Anzahl der falscheEingaben kleiner als 10 ist. Dies bedeutet, dass der Spieler bis zu 10 falsche Eingaben machen darf, bevor das Spiel endet.
 System.out.print("Gib einen Buchstaben ein: ");: Gibt eine Aufforderung aus, einen Buchstaben einzugeben.
